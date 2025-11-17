@@ -1,0 +1,7 @@
+{
+  "name": "GeoBoard - Local Community Hub",
+  "description": "A geo-location based community board that connects you with information, events, and discussions happening right in your neighborhood. Discover local posts, create your own, and get AI-powered suggestions for what's happening around you.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
